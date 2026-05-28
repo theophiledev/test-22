@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mask Detection System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #141e30, #243b55);
+            color: #ffffff;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-top: 20px;
+        }
+        p {
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
+        ol {
+            text-align: left;
+            display: inline-block;
+            margin: 20px auto;
+            padding: 0;
+            list-style: none;
+        }
+        ol li {
+            background: #1f4068;
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        button {
+            background: #3282b8;
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1em;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+        button:hover {
+            background: #0f4c75;
+        }
+        a {
+            text-decoration: none;
+        }
+        form {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to the Mask Detection System</h1>
+    <p>{{ description }}</p>
+    <h2>Steps to Use:</h2>
+    <ol>
+        <li>Click on the "Start Detection" button below to begin.</li>
+        <li>Allow access to your webcam if prompted.</li>
+        <li>Position your face in front of the camera for detection.</li>
+        <li>To stop detection, click the "Stop Detection" button.</li>
+    </ol>
+    <a href="/video_feed" target="_blank">
+        <button>Start Detection</button>
+    </a>
+    <form action="/stop_detection" method="post" style="margin-top: 10px;">
+        <button type="submit">Stop Detection</button>
+    </form>
+</body>
+</html>
